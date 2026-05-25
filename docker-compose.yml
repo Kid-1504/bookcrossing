@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: course-work-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: course_work
+      POSTGRES_USER: bookcrossing
+      POSTGRES_PASSWORD: bookcrossing
+    ports:
+      - "5432:5432"
+    volumes:
+      - course_work_postgres_data:/var/lib/postgresql/data
+      - ./db/course_work.sql:/docker-entrypoint-initdb.d/01-course_work.sql:ro
+
+volumes:
+  course_work_postgres_data:

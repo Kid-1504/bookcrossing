@@ -1,0 +1,14 @@
+package com.bookcrossing.backend.notification;
+
+public enum NotificationType {
+    NEW_REQUEST,
+    REQUEST_ACCEPTED,
+    REQUEST_REJECTED,
+    REQUEST_CANCELLED,
+    REQUEST_EXPIRED,
+    CONFIRM_REMINDER,
+    TRANSACTION_STARTED,
+    TRANSACTION_COMPLETED,
+    TRANSACTION_CANCELLED,
+    TRANSACTION_DISPUTED
+}

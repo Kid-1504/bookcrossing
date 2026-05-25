@@ -1,0 +1,26 @@
+# Build
+backend/target/
+frontend/dist/
+frontend/node_modules/
+
+# Uploads & local data
+backend/uploads/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Env & secrets
+.env
+.env.*
+
+# Archives & temp
+*.zip
+~$*
+~WRL*.tmp
+
+# Maven wrapper jar (downloaded on first mvnw run)
+backend/.mvn/wrapper/maven-wrapper.jar
